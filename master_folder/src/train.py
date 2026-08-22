@@ -2,6 +2,7 @@
 # logs params/metrics to a local mlflow store and drops the winning model into src/model.joblib
 
 import os
+os.environ.setdefault("MLFLOW_ALLOW_FILE_STORE", "true")
 import joblib
 import pandas as pd
 import mlflow
